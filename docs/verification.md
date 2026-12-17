@@ -22,3 +22,7 @@ Run `npm test` using Node.js 20 or newer. The examples assert the expected decis
 4. Reset to **2%**. Compare the default decisions above. Check the page with keyboard controls and reduced motion.
 
 If the graph is missing, confirm the JS and CSS files were copied alongside the HTML. If outcomes differ, check the limit and input order before changing an assertion. No test here certifies a live service or model.
+
+## Featured comparison
+
+Allow the $40 difference on a $1,000 order. Apply each setting, then compare the highlighted I-172 record with its corresponding card. Reset the batch before performing the next check.

@@ -1,6 +1,6 @@
 {
   "name": "accounts-payable-demo",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "description": "Accounts payable that checks before it pays",
   "scripts": {
