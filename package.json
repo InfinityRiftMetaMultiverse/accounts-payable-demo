@@ -1,0 +1,13 @@
+{
+  "name": "accounts-payable-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Accounts payable that checks before it pays",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
